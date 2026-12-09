@@ -24,16 +24,6 @@ pnpm lint
 
 ## Publicar en Dokploy
 
-`pnpm build` deja todo en `out/`. Sírvelo con cualquier servidor estático (nginx, Caddy). Para que las URLs inexistentes muestren la página 404 animada, configura el servidor para responder `404.html`, por ejemplo en nginx:
+El `Dockerfile` compila el sitio con pnpm y lo sirve con nginx (`nginx.conf` ya incluye la 404 animada, gzip y caché larga para `/_next/static/`).
 
-```nginx
-error_page 404 /404.html;
-```
-
-Para que cargue rápido, activa compresión y caché larga para los archivos con hash:
-
-```nginx
-gzip on;
-gzip_types text/css application/javascript image/svg+xml application/json;
-location /_next/static/ { add_header Cache-Control "public, max-age=31536000, immutable"; }
-```
+En Dokploy: aplicación desde GitHub → repo `jmarianoh/pudusoluciones`, rama `main`, build path `/web`, build type **Dockerfile**, puerto del contenedor **80**.
