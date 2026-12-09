@@ -91,9 +91,9 @@ Después de 4 semanas, comparar por pilar: alcance, guardados y mensajes recibid
 
 Producido y listo para publicar (ver `textos.md` para fechas, captions y hashtags):
 
-- `pudu/`: 12 poses del pudú en PNG con fondo transparente.
+- `pudu/`: 20 poses del pudú en PNG con fondo transparente (13–20 de reserva: megáfono, lupa SEO, web en celular, cohete, gráfico, reseñas, reservas, despacho).
 - `posts/`: 12 carruseles y posts (48 láminas de 1080×1350).
 - `reels/`: 6 Reels de 8 s en 1080×1920 (HEVC): lanzamiento, abierto 24/7, Navidad, ¿por qué un pudú?, Concepción, la IA te recomienda.
 - `mockups/`: maquetas del "antes y después" (ejemplo ficticio).
 
-Cambios respecto al plan: las demos del bot y del "antes y después" quedaron como carruseles (no se pudo instalar ffmpeg para grabar video), y se sumaron Reels de Navidad, "abierto 24/7" y Concepción. Créditos usados: ~930; quedan ~17.
+Cambios respecto al plan: las demos del bot y del "antes y después" quedaron como carruseles (no se pudo instalar ffmpeg para grabar video), y se sumaron Reels de Navidad, "abierto 24/7" y Concepción. Créditos usados: ~946; quedan ~1.
