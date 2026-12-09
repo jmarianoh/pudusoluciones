@@ -93,7 +93,7 @@ Producido y listo para publicar (ver `textos.md` para fechas, captions y hashtag
 
 - `pudu/`: 12 poses del pudú en PNG con fondo transparente.
 - `posts/`: 12 carruseles y posts (48 láminas de 1080×1350).
-- `reels/`: 5 Reels de 8 s en 1080×1920 (HEVC): lanzamiento, abierto 24/7, Navidad, ¿por qué un pudú?, Concepción.
+- `reels/`: 6 Reels de 8 s en 1080×1920 (HEVC): lanzamiento, abierto 24/7, Navidad, ¿por qué un pudú?, Concepción, la IA te recomienda.
 - `mockups/`: maquetas del "antes y después" (ejemplo ficticio).
 
-Cambios respecto al plan: las demos del bot y del "antes y después" quedaron como carruseles (no se pudo instalar ffmpeg para grabar video), y se sumaron Reels de Navidad, "abierto 24/7" y Concepción. Créditos usados: ~780; quedan ~169.
+Cambios respecto al plan: las demos del bot y del "antes y después" quedaron como carruseles (no se pudo instalar ffmpeg para grabar video), y se sumaron Reels de Navidad, "abierto 24/7" y Concepción. Créditos usados: ~930; quedan ~17.

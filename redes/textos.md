@@ -75,6 +75,12 @@ Tu ficha de Google Maps al 100% en 7 pasos 📍 Guárdalo y hazlo esta semana: e
 Haz la prueba: pregúntale a ChatGPT por tu rubro en tu comuna. ¿Te recomienda a ti o a tu competencia? 🤔
 #InteligenciaArtificial #ChatGPT #PymesChile #MarketingDigital #Concepción
 
+## Sáb 9 ene · Reel `reels/6-ia-te-recomienda.mp4`
+Cuando alguien le pregunta a la IA por tu rubro en tu comuna… ¿a quién recomienda? 🔮
+Las IA como ChatGPT o Gemini eligen negocios con información clara, reseñas y presencia en varias fuentes. Te ayudamos a que seas tú.
+👉 pudusoluciones.cl
+#InteligenciaArtificial #ChatGPT #MarketingDigital #PymesChile #Concepción
+
 ## Lun 11 ene · Carrusel `posts/10-sercotec-fosis`
 ¿Puedes postular tu página web a Sercotec o FOSIS? Te contamos cómo prepararte (desliza).
 Importante: cada fondo tiene sus propias bases; confirma siempre que el gasto sea financiable.
